@@ -42,7 +42,7 @@ input:
   pipe:
     - anemoi_dataset:
         dataset: https://data.ecmwf.int/anemoi-datasets/era5-o96-1979-2023-6h-v8.zarr
-    - z_to_orog:
+    - z_to_orog_fields:
         orography: orography
         geopotential: z
 ```
